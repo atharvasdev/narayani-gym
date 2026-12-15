@@ -533,16 +533,26 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMedia();setDra
 
 // Pre-select form dropdown from buttons with data-plan
 document.querySelectorAll('.pick').forEach(a=>a.addEventListener('click',()=>{document.getElementById('i').value=a.dataset.plan}));
-
-// Form
+// Form -> opens WhatsApp with pre-filled details
 const f=document.getElementById('form'),ok=document.getElementById('ok'),err=document.getElementById('err');
 f.onsubmit=e=>{e.preventDefault();
- const n=f.n.value.trim(),p=f.p.value.trim();
+ const n=f.n.value.trim(),p=f.p.value.trim(),goal=f.i.value,msg=f.m.value.trim();
  if(!n||!p){err.hidden=false;ok.hidden=true;return}
  err.hidden=true;
- ok.textContent=`Thanks, ${n}! We’ve received your request to join Narayani Gym (${f.i.value}) and will contact you on ${p} shortly.`;
- ok.hidden=false;f.reset();
+ const lines=[
+  'Hello Narayani Gym! I would like to join.',
+  `Name: ${n}`,
+  `Phone: ${p}`,
+  `Interested in: ${goal}`
+ ];
+ if(msg) lines.push(`Message: ${msg}`);
+ const waUrl=`https://wa.me/919921967570?text=${encodeURIComponent(lines.join('\n'))}`;
+ ok.textContent=`Opening WhatsApp to send your details for ${goal}...`;
+ ok.hidden=false;
+ f.reset();
+ window.location.href=waUrl;
 };
+
 document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
 </body>
