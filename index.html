@@ -463,19 +463,22 @@ textarea.field{min-height:6rem;resize:vertical}
 //  thumb = optional cover picture for a video card (leave out to use a plain play card)
 //  src   = leave '' to show a placeholder until your file is ready
 // =====================================================================
-const media=[
+];
+  const media=[
  // ---- PHOTOS ----
- {type:'image',cat:'Strength Zone',cap:'Heavy Free-Weight & Squat Rack Zone',src:'squat.JPG.jpeg'},   // e.g. 'images/squat-rack.jpg'
+ {type:'image',cat:'Strength Zone',cap:'Heavy Free-Weight & Squat Rack Zone',src:'squat.JPG.jpeg'},
  {type:'image',cat:'Strength Zone',cap:'Dumbbell Area & Benches',src:'dumb.JPG.jpeg'},
  {type:'image',cat:'Cardio & Turf',cap:'Cardio Floor: Treadmills & Bikes',src:'cardio.JPG.jpeg'},
- {type:'image',cat:'Cardio & Turf',cap:'Rooftop Functional Turf Zone',src:'gym28.JPG.jpeg'},
- {type:'image',cat:'Group Studio',cap:'Group Class Studio',src:'gymchat.JPG.jpeg'},
- {type:'image',cat:'Group Studio',cap:'Stretching & Mobility Corner',src:'gym33.JPG.jpeg'},
+ {type:'image',cat:'Cardio & Turf',cap:'Functional Turf & Training Floor',src:'gym28.JPG.jpeg'},
+ {type:'image',cat:'Group Studio',cap:'Group Training & Workout Zone',src:'gym33.JPG.jpeg'},
+ {type:'image',cat:'Group Studio',cap:'Strength & Conditioning Floor',src:'gym36.JPG.jpeg'},
+ {type:'image',cat:'Group Studio',cap:'Narayani Gym Interior',src:'gymchat.JPG.jpeg'},
+
  // ---- VIDEOS ----
- {type:'video',cat:'Strength Zone',cap:'Gym Tour (local video file)',src:'2.mp4',thumb:''},           // e.g. src:'videos/gym-tour.mp4'
- {type:'video',cat:'Group Studio',cap:'Class Highlights ',src:'1.mp4'}                        // e.g. src:'https://www.youtube.com/watch?v=VIDEO_ID'
- // , add more items here, separated by commas
+ {type:'video',cat:'Strength Zone',cap:'Narayani Gym Training Video 1',src:'1.mp4',thumb:'squat.JPG.jpeg'},
+ {type:'video',cat:'Cardio & Turf',cap:'Narayani Gym Training Video 2',src:'2.mp4',thumb:'gym28.JPG.jpeg'}
 ];
+
 const cats=['All','Strength Zone','Cardio & Turf','Group Studio','Videos'];
 // =====================================================================
 
