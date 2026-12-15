@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Narayani Gym | Best Gym &amp; Fitness Center in Nanded, Maharashtra</title>
+<meta name="description" content="Join Narayani Gym on Chhatrapati Chowk to Kabra Nagar Road, Ambika Nagar, Tirumala Nagar, Nanded. Certified personal training, strength &amp; conditioning, fat loss, and nutrition guidance with Founder Nitin Kamble. Open Mon–Sat 5:00 AM – 10:00 PM.">
+<meta name="keywords" content="Narayani Gym, Gym in Nanded, Best Gym in Nanded, Fitness Center Tirumala Nagar Nanded, Kabra Nagar Road Gym, Nitin Kamble Trainer, Strength Training Nanded">
+<meta name="robots" content="index, follow">
+<!-- Open Graph: link preview card for WhatsApp, Instagram and other apps -->
+<meta property="og:title" content="Narayani Gym | Best Gym &amp; Fitness Center in Nanded, Maharashtra">
+<meta property="og:description" content="Join Narayani Gym on Chhatrapati Chowk to Kabra Nagar Road, Ambika Nagar, Tirumala Nagar, Nanded. Certified personal training, strength &amp; conditioning, fat loss, and nutrition guidance with Founder Nitin Kamble. Open Mon–Sat 5:00 AM – 10:00 PM.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="Narayani Gym">
+<meta name="claude:search" content="Mobile-first website for Narayani Gym, a neighborhood fitness gym in Ambika Nagar, Nanded, Maharashtra. App-style dark charcoal, gold and turf-green design with sticky call, WhatsApp and join buttons, photo and video gallery, training programs, daily schedule, member transformations, founder introduction, join-gym form, nutrition tips, FAQ and Instagram link.">
+<meta name="theme-color" content="#0B0B09">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExerciseGym",
+  "name": "Narayani Gym",
+  "description": "Neighborhood gym in Nanded offering certified personal training, strength and conditioning, fat loss and nutrition guidance.",
+  "founder": {"@type": "Person", "name": "Nitin Kamble", "jobTitle": "Founder & Head Trainer"},
+  "telephone": "+91-9921967570",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Chhatrapati Chowk to Kabra Nagar Road, Ambika Nagar, Tirumala Nagar",
+    "addressLocality": "Nanded",
+    "addressRegion": "Maharashtra",
+    "postalCode": "431605",
+    "addressCountry": "IN"
+  },
+  "hasMap": "https://maps.google.com/?q=Chhatrapati+Chowk+to+Kabra+Nagar+Road,+Ambika+Nagar,+Tirumala+Nagar,+Nanded,+Maharashtra+431605",
+  "openingHours": "Mo-Sa 05:00-22:00",
+  "sameAs": ["https://www.instagram.com/narayanigym?avpt=MXZnbW44bnVpdm8xcg=="]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================
+   NARAYANI GYM: mobile-first, pure CSS3 (no frameworks)
+   Base styles target phones (360px to 430px). On larger
+   screens the site stays a centered, app-style column.
+   ========================================================== */
+
+/* ---------- Design tokens ---------- */
+:root{
+  --bg:#0B0B09;          /* app background (charcoal black) */
+  --bg-outer:#050504;    /* area around the app column on desktop */
+  --bg-alt:#090907;      /* alternate section background */
+  --card:#151410;        /* card surfaces (rubber-floor grey) */
+  --body:#BDB8AA;        /* body text */
+  --white:#fff;
+  --gold:#F2B705;        /* primary accent (STRONGER lettering) */
+  --gold-hover:#FFCB2E;
+  --gold-rgb:242,183,5;
+  --line:#2e2b22;
+  --line-strong:#3d392c;
+  --muted:#8a8474;
+  --whatsapp:#25D366;    /* official WhatsApp green */
+  --warn:#fb923c;
+  --font-head:Oswald,Impact,sans-serif;
+  --font-body:Inter,system-ui,sans-serif;
+  --safe-top:env(safe-area-inset-top,0px);
+  --safe-bottom:env(safe-area-inset-bottom,0px);
+  --header-h:60px;
+  --bar-h:64px;          /* bottom action bar height (without safe area) */
+  --tap:48px;            /* minimum touch target */
+  --app-w:30rem;         /* app column width on large screens */
+  color-scheme:dark;
+}
+
+/* ---------- Reset ---------- */
+*,*::before,*::after{box-sizing:border-box;margin:0;border:0 solid transparent;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + var(--safe-top) + .5rem);-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden;background:var(--bg-outer)}
+html.no-scroll{overflow:hidden}
+body{background:var(--bg-outer);color:var(--body);font-family:var(--font-body);font-size:1rem;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--font-head);color:var(--white);letter-spacing:.01em;font-weight:400;line-height:1.15}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;padding:0}
+img,svg,video,iframe{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit;background:none;padding:0}
+button{cursor:pointer}
+[hidden]{display:none!important}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,.gallery-card:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* ---------- App shell (centered phone-width column) ---------- */
+.app{position:relative;width:100%;max-width:var(--app-w);min-height:100vh;min-height:100dvh;margin:0 auto;background:var(--bg);overflow-x:clip;padding-bottom:calc(var(--bar-h) + var(--safe-bottom) + 1rem)}
+@media (min-width:481px){.app{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 0 60px rgba(0,0,0,.6)}}
+
+/* ---------- Layout helpers ---------- */
+.section{padding:3rem 1rem}
+.section--alt{background:var(--bg-alt)}
+.section-title{font-size:clamp(1.75rem,7.5vw,2.25rem);font-weight:700}
+.section-intro{margin-top:.5rem}
+.stack{display:flex;flex-direction:column;gap:.75rem}
+.stack--lg{gap:1rem;margin-top:1.5rem}
+.card{background:var(--card);border-radius:1rem;padding:1.25rem}
+.card h3{font-size:1.375rem}
+.card p{margin-top:.5rem}
+
+/* Horizontal swipe rows (filter tabs) */
+.swipe{display:flex;gap:.75rem;margin:0 -1rem;padding:0 1rem .25rem;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scroll-padding:0 1rem;scrollbar-width:none;-ms-overflow-style:none}
+.swipe::-webkit-scrollbar{display:none}
+.swipe>*{flex:0 0 auto;scroll-snap-align:start}
+
+/* ---------- Buttons (all >= 48px tall) ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:var(--tap);padding:.75rem 1.25rem;font-weight:600;line-height:1.2;text-align:center;border-radius:.75rem;transition:transform .15s,background .15s,border-color .15s,color .15s}
+.btn:active{transform:scale(.98)}
+.btn--gold{background:var(--gold);color:var(--bg)}
+.btn--gold:active{background:var(--gold-hover)}
+.btn--ghost{border:1.5px solid var(--line-strong);color:var(--white)}
+.btn--ghost:active{border-color:var(--gold);color:var(--gold)}
+.btn--whatsapp{background:var(--whatsapp);color:var(--bg)}
+.btn--insta{background:linear-gradient(45deg,#f9a03f,#e1306c 50%,#7a3cff);color:var(--white)}
+.btn--block{display:flex;width:100%}
+.btn-row{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+@media (hover:hover){
+  .btn:hover{transform:translateY(-2px)}
+  .btn--gold:hover{background:var(--gold-hover)}
+  .btn--ghost:hover{border-color:var(--gold);color:var(--gold)}
+}
+
+/* ---------- Compact header + hamburger drawer ---------- */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:40;max-width:var(--app-w);margin:0 auto;padding-top:var(--safe-top);background:rgba(11,11,9,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.06)}
+.site-header__bar{display:flex;align-items:center;justify-content:space-between;height:var(--header-h);padding:0 .5rem 0 1rem}
+.logo{display:flex;align-items:center;min-height:var(--tap);font-family:var(--font-head);font-size:1.5rem;font-weight:700;color:var(--white)}
+.burger{display:flex;align-items:center;justify-content:center;width:var(--tap);height:var(--tap);color:var(--white);border-radius:.75rem}
+.burger .i-close{display:none}
+.burger[aria-expanded="true"] .i-open{display:none}
+.burger[aria-expanded="true"] .i-close{display:block}
+.drawer{display:none;flex-direction:column;max-height:calc(100vh - var(--header-h) - var(--safe-top));max-height:calc(100dvh - var(--header-h) - var(--safe-top));overflow-y:auto;padding:.25rem 1rem 1rem;background:var(--bg);border-top:1px solid rgba(255,255,255,.06)}
+.drawer.open{display:flex}
+.drawer a{display:flex;align-items:center;min-height:var(--tap);font-weight:500;color:var(--white);border-bottom:1px solid rgba(255,255,255,.05)}
+.drawer a:active{color:var(--gold)}
+.drawer .btn{margin-top:1rem;border-bottom:0;color:var(--bg)}
+
+/* ---------- Sticky bottom quick-action bar ---------- */
+.action-bar{position:fixed;bottom:0;left:0;right:0;z-index:45;max-width:var(--app-w);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;padding:.5rem .75rem calc(.5rem + var(--safe-bottom));background:rgba(11,11,9,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:1px solid rgba(255,255,255,.08)}
+.action-bar a{display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:calc(var(--bar-h) - 1rem);padding:0 .5rem;font-size:.9375rem;font-weight:600;line-height:1.1;border-radius:.75rem;transition:transform .15s}
+.action-bar a:active{transform:scale(.96)}
+.action-bar svg{flex:0 0 auto}
+.ab-call{border:1.5px solid var(--line-strong);color:var(--white)}
+.ab-wa{background:var(--whatsapp);color:var(--bg)}
+.ab-join{background:var(--gold);color:var(--bg)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:calc(var(--header-h) + var(--safe-top) + 2rem) 1rem 2.5rem}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,transparent 80%,#0B0B09),radial-gradient(ellipse 70% 30% at 92% 4%,rgba(255,214,120,.26),transparent 70%),radial-gradient(ellipse 50% 22% at 4% 10%,rgba(255,214,120,.10),transparent 70%),radial-gradient(ellipse 110% 40% at 15% 108%,rgba(46,90,44,.55),transparent 70%),linear-gradient(180deg,#0B0B09 0%,#12110D 55%,#0E170E 100%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.2;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 420' fill='none' stroke='%23FFE2A0' stroke-width='3' stroke-linejoin='round'%3E%3Cpath d='M20 60L330 20 250 130Z'/%3E%3Cpath d='M300 190L560 90 520 250Z' stroke-opacity='.8'/%3E%3Cpath d='M60 250L280 230 170 330Z' stroke-opacity='.6'/%3E%3C/svg%3E") right -30px top 60px/min(300px,80vw) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300' fill='none' stroke='%23F2B705' stroke-width='3'%3E%3Cpath d='M330 0L60 300M470 0L740 300M345 60h110M335 120h130M322 190h156M300 270h200'/%3E%3C/svg%3E") center bottom/min(480px,110vw) no-repeat}
+.hero h1,.hero p{text-shadow:0 2px 16px rgba(0,0,0,.65)}
+.hero h1{font-size:clamp(2.25rem,10.5vw,3rem);font-weight:700;line-height:1.05}
+.hero__lead{margin-top:1rem;font-size:1.0625rem;line-height:1.6}
+.hero__cta{margin-top:1.5rem}
+.info-grid{display:flex;flex-direction:column;gap:.75rem;margin-top:2rem}
+.info-card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:1rem;padding:1.125rem}
+.info-card h3{margin-bottom:.375rem;font-size:1.25rem}
+.link-gold{display:inline-flex;align-items:center;min-height:var(--tap);color:var(--gold);font-weight:600}
+.info-card .btn-row{margin-top:.5rem}
+
+/* ---------- Why choose us ---------- */
+.feature-list{display:flex;flex-direction:column;gap:.75rem;margin-top:1.5rem}
+.feature{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border-radius:1rem;padding:1.125rem}
+.feature__icon{flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:3rem;height:3rem;font-size:1.5rem;border-radius:.75rem;background:rgba(var(--gold-rgb),.12)}
+.feature h3{font-size:1.25rem}
+.feature p{margin-top:.25rem}
+
+/* ---------- Gallery ---------- */
+.gallery-tabs{margin-top:1.25rem}
+.tab{min-height:var(--tap);padding:0 1.25rem;border-radius:999px;border:1px solid var(--line);color:var(--white);font-weight:500;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.tab.on{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+.gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem;margin-top:1rem}
+.gallery-card{position:relative;overflow:hidden;aspect-ratio:4/5;border-radius:.75rem;background:var(--card);cursor:pointer;transition:transform .15s}
+.gallery-card:active{transform:scale(.98)}
+.gallery-card__media{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:.75rem;font-size:.875rem;color:var(--muted);background:linear-gradient(135deg,#1d1b15,#12110d)}
+.gallery-card img,.gallery-card video{width:100%;height:100%;object-fit:cover}
+.play-badge{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:rgba(242,183,5,.95);box-shadow:0 4px 20px rgba(0,0,0,.5)}
+.play-badge::after{content:"";position:absolute;top:50%;left:50%;margin:-10px 0 0 -6px;border-left:16px solid var(--bg);border-top:10px solid transparent;border-bottom:10px solid transparent}
+
+/* ---------- Programs ---------- */
+.program-icon{font-size:2rem;line-height:1}
+.program-card h3{margin-top:.75rem}
+.badge{display:inline-block;margin-top:.625rem;padding:.375rem .875rem;font-size:.875rem;font-weight:600;line-height:1.3;color:var(--gold);border:1px solid rgba(var(--gold-rgb),.4);border-radius:1rem}
+.center-cta{margin-top:1.5rem}
+
+/* ---------- Daily schedule ---------- */
+.schedule{margin-top:1.5rem;background:var(--card);border-radius:1rem;overflow:hidden}
+.slot{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:1rem 1.25rem}
+.slot+.slot{border-top:1px solid rgba(255,255,255,.06)}
+.slot__time{font-family:var(--font-head);font-size:1.0625rem;line-height:1.3;color:var(--gold)}
+.slot__what{color:var(--white);font-weight:600}
+.slot__what span{display:block;margin-top:.125rem;color:var(--body);font-weight:400}
+.slot--closed .slot__time{color:var(--muted)}
+.fine{margin-top:1rem;font-size:.9375rem}
+
+/* ---------- Owner + contact ---------- */
+.panel{background:var(--card);border-radius:1rem;padding:1.5rem 1.25rem}
+.section-title+.panel{margin-top:1.5rem}
+.panel+.panel{margin-top:1rem}
+.monogram{display:flex;align-items:center;justify-content:center;width:7.5rem;height:7.5rem;border-radius:50%;background:radial-gradient(circle at 30% 25%,#1d1b15,var(--bg));border:3px solid var(--gold);box-shadow:0 0 0 6px rgba(var(--gold-rgb),.12);font-family:var(--font-head);font-size:3rem;font-weight:700;letter-spacing:.04em;line-height:1;color:var(--gold)}
+.owner-name{margin-top:1rem;font-size:1.875rem}
+.owner-title{color:var(--gold);font-weight:600}
+.owner-bio{margin-top:.75rem}
+.credentials{margin-top:1rem}
+.credentials strong{color:var(--white);font-weight:600}
+.credentials li{margin-top:.375rem}
+.form-title{margin-bottom:1rem;font-size:1.875rem}
+.form{display:flex;flex-direction:column;gap:1rem}
+.form label{display:block;font-weight:500;color:var(--white)}
+.field{display:block;width:100%;min-height:var(--tap);margin-top:.375rem;padding:.75rem 1rem;font-size:1rem;background:var(--bg);border:1px solid var(--line);border-radius:.75rem;color:var(--white)}
+select.field{appearance:none;-webkit-appearance:none;padding-right:2.5rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23BDB8AA' stroke-width='2'%3E%3Cpath d='M3 6l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center}
+.field:focus{border-color:var(--gold);outline:none}
+textarea.field{min-height:6rem;resize:vertical}
+.form-error{color:var(--warn)}
+.form-success{padding:1rem;border:1px solid rgba(var(--gold-rgb),.5);border-radius:.75rem;background:rgba(var(--gold-rgb),.1);color:var(--white)}
+.panel .btn-row{margin-top:1rem}
+.map-box{display:flex;align-items:center;justify-content:center;height:12rem;margin-top:1rem;padding:1rem;text-align:center;font-size:.9375rem;color:var(--muted);border:1px dashed rgba(255,255,255,.18);border-radius:.75rem}
+
+/* ---------- Nutrition ---------- */
+.note{margin-top:1.5rem;padding-left:1rem;font-size:.9375rem;border-left:3px solid var(--gold)}
+
+/* ---------- FAQ accordion ---------- */
+.faq{margin-top:1.5rem;display:flex;flex-direction:column;gap:.5rem}
+.faq details{background:var(--card);border-radius:.75rem}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:56px;padding:.75rem 1.25rem;font-weight:600;color:var(--white);cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:0 0 auto;width:.6rem;height:.6rem;margin-top:-.2rem;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{margin-top:.2rem;transform:rotate(-135deg)}
+.faq details p{padding:0 1.25rem 1.25rem}
+
+/* ---------- Instagram ---------- */
+.instagram{padding:0 1rem 3rem}
+.instagram__box{padding:2rem 1.25rem;text-align:center;background:var(--card);border-radius:1.25rem}
+.ig-icon{margin:0 auto;display:flex;align-items:center;justify-content:center;width:4rem;height:4rem;border-radius:1rem;background:linear-gradient(45deg,#f9a03f,#e1306c 50%,#7a3cff)}
+.instagram h2{margin-top:1rem;font-size:clamp(1.75rem,8vw,2.25rem);font-weight:700;overflow-wrap:anywhere}
+.instagram p{margin-top:.5rem}
+.instagram .btn{margin-top:1.25rem}
+
+/* ---------- Footer ---------- */
+.site-footer{padding:2rem 1rem 1rem;border-top:1px solid rgba(255,255,255,.06)}
+.footer-brand{font-family:var(--font-head);font-size:1.5rem;line-height:1.2;color:var(--white)}
+.site-footer p{margin-top:.5rem}
+.footer-links{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem;margin:1rem 0}
+.footer-links a{display:flex;align-items:center;min-height:var(--tap)}
+
+/* ---------- Lightbox (full viewport) ---------- */
+.lightbox{position:fixed;inset:0;z-index:60;display:none;flex-direction:column;align-items:center;justify-content:center;padding:calc(var(--safe-top) + 4.5rem) .75rem calc(var(--safe-bottom) + 1rem);background:#000}
+.lightbox.open{display:flex}
+.lightbox__close{position:absolute;top:calc(var(--safe-top) + .5rem);right:.5rem;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.14);font-size:2.25rem;line-height:1;color:var(--white)}
+.lightbox__figure{width:100%;max-width:48rem}
+.lightbox__media{display:flex;align-items:center;justify-content:center;width:100%;min-height:12rem;overflow:hidden;border-radius:.75rem;background:var(--card);padding:1rem;text-align:center;color:var(--muted)}
+.lightbox__media:has(img,video,iframe){padding:0;background:#000}
+.lightbox__media img,.lightbox__media video{width:100%;height:auto;max-height:78vh;max-height:78dvh;object-fit:contain}
+.lightbox__media iframe{width:100%;aspect-ratio:16/9;border:0}
+.lightbox__caption{margin-top:.75rem;text-align:center;font-size:.9375rem;color:var(--white)}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<div class="app">
+
+<!-- COMPACT HEADER + DRAWER -->
+<header class="site-header">
+ <div class="site-header__bar">
+  <a href="#home" class="logo">Narayani Gym</a>
+  <button id="burger" class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+   <svg class="i-open" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h18M4 13h18M4 19h18"/></svg>
+   <svg class="i-close" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l14 14M20 6L6 20"/></svg>
+  </button>
+ </div>
+ <nav id="drawer" class="drawer" aria-label="Main menu">
+  <a href="#home">Home</a><a href="#why">Why Choose Us</a><a href="#gallery">Gallery</a><a href="#programs">Programs</a><a href="#schedule">Daily Schedule</a><a href="#contact">Owner &amp; Contact</a><a href="#nutrition">Nutrition</a><a href="#faq">FAQ</a>
+  <a href="#contact" class="btn btn--gold">Join Gym</a>
+ </nav>
+</header>
+
+<main>
+<!-- 1 HOME -->
+<section id="home" class="hero">
+ <h1>Build Strength. Transform Your Life.</h1>
+ <p class="hero__lead">Narayani Gym is Nanded’s trusted neighborhood fitness space built for beginners, everyday lifters, and busy professionals looking for real, lasting results.</p>
+ <div class="stack hero__cta">
+  <a href="#contact" class="btn btn--gold btn--block">Join Gym</a>
+  <a href="#programs" class="btn btn--ghost btn--block">Explore Training Programs</a>
+ </div>
+ <div class="info-grid">
+  <div class="info-card">
+   <h3>Location</h3>
+   <p>Chhatrapati Chowk to Kabra Nagar Road, Ambika Nagar, Tirumala Nagar, Nanded, Maharashtra 431605</p>
+   <a href="https://maps.google.com/?q=Chhatrapati+Chowk+to+Kabra+Nagar+Road,+Ambika+Nagar,+Tirumala+Nagar,+Nanded,+Maharashtra+431605" target="_blank" rel="noopener" class="link-gold">View on Google Maps</a>
+  </div>
+  <div class="info-card">
+   <h3>Opening hours</h3>
+   <p>Mon–Sat: 5:00 AM – 10:00 PM<br>Sunday: Closed</p>
+  </div>
+  <div class="info-card">
+   <h3>Talk to us</h3>
+   <div class="btn-row">
+    <a href="tel:+919921967570" class="btn btn--ghost">Call 9921967570</a>
+    <a href="https://wa.me/919921967570" target="_blank" rel="noopener" class="btn btn--whatsapp">WhatsApp 9921967570</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 2 WHY CHOOSE US -->
+<section id="why" class="section">
+ <h2 class="section-title">Why choose Narayani Gym</h2>
+ <div class="feature-list">
+  <div class="feature"><div class="feature__icon" aria-hidden="true">🎓</div><div><h3>Certified, hands-on trainers</h3><p>Nitin Kamble and the team guide your form, plan and progress so every rep counts.</p></div></div>
+  <div class="feature"><div class="feature__icon" aria-hidden="true">🏋️</div><div><h3>Strength, cardio and turf</h3><p>Free weights, machines, cardio equipment and an open rooftop functional turf zone.</p></div></div>
+  <div class="feature"><div class="feature__icon" aria-hidden="true">🌱</div><div><h3>Beginner friendly</h3><p>New to the gym? We start with the basics and build you up safely.</p></div></div>
+  <div class="feature"><div class="feature__icon" aria-hidden="true">🥗</div><div><h3>Workout and nutrition guidance</h3><p>Personalized workout and food guidance, not just access to equipment.</p></div></div>
+  <div class="feature"><div class="feature__icon" aria-hidden="true">⏰</div><div><h3>Long opening hours</h3><p>Open Monday to Saturday, 5:00 AM to 10:00 PM, so you can train before or after work.</p></div></div>
+  <div class="feature"><div class="feature__icon" aria-hidden="true">🤝</div><div><h3>A welcoming community</h3><p>A disciplined, supportive, results-driven environment for everyone in Nanded.</p></div></div>
+ </div>
+</section>
+
+<!-- 3 GALLERY -->
+<section id="gallery" class="section section--alt">
+ <h2 class="section-title">Inside our facility</h2>
+ <p class="section-intro">Swipe the tabs, tap any photo or video to open it.</p>
+ <div class="swipe gallery-tabs" id="tabs" role="group" aria-label="Gallery filters"></div>
+ <div class="gallery-grid" id="grid"></div>
+</section>
+
+<!-- 4 PROGRAMS -->
+<section id="programs" class="section">
+ <h2 class="section-title">Training programs</h2>
+ <div class="stack stack--lg">
+  <article class="card program-card"><div class="program-icon" aria-hidden="true">🏋️</div><h3>Strength &amp; Hypertrophy Training</h3><span class="badge">For: Beginners, first-timers and anyone returning after a long break</span><p>Progressive weight training on free weights and machines to build muscle, power and a stronger frame. Your coach sets the exercises, reps and weights, and teaches safe form from day one.</p></article>
+  <article class="card program-card"><div class="program-icon" aria-hidden="true">🔥</div><h3>Fat Loss &amp; HIIT Conditioning</h3><span class="badge">For: Members who want to lose body fat and improve stamina</span><p>High-energy interval circuits and conditioning sessions that burn calories, raise your fitness and fit into a busy day. Intensity is scaled to your level so you can keep going.</p></article>
+  <article class="card program-card"><div class="program-icon" aria-hidden="true">🎯</div><h3>1-on-1 Personal Coaching &amp; Body Transformation</h3><span class="badge">For: Anyone who wants a personal plan and one-to-one attention</span><p>Individual sessions with a trainer who builds your plan around your goal, tracks your progress and adjusts your workouts and food habits as you improve.</p></article>
+  <article class="card program-card"><div class="program-icon" aria-hidden="true">🧘</div><h3>Beginner Foundation &amp; Mobility Program</h3><span class="badge">For: New members, office-goers and people with stiff, desk-bound bodies</span><p>A gentle start to training that covers basic movement patterns, core strength, posture and mobility work, so you build a safe base before moving to heavier training.</p></article>
+ </div>
+ <div class="center-cta"><a href="#contact" data-plan="Program Consultation" class="btn btn--gold btn--block pick">Book a Program Consultation</a></div>
+</section>
+
+<!-- 5 DAILY SCHEDULE -->
+<section id="schedule" class="section section--alt">
+ <h2 class="section-title">Daily schedule</h2>
+ <p class="section-intro">We are open Monday to Saturday, 5:00 AM to 10:00 PM. Pick the time of day that fits your routine.</p>
+ <div class="schedule">
+  <div class="slot"><div class="slot__time">5:00 – 8:00 AM</div><div class="slot__what">Early morning<span>Start your day before work or college.</span></div></div>
+  <div class="slot"><div class="slot__time">8:00 AM – 12:00 PM</div><div class="slot__what">Morning<span>A relaxed mid-morning session.</span></div></div>
+  <div class="slot"><div class="slot__time">12:00 – 4:00 PM</div><div class="slot__what">Afternoon<span>A flexible slot for shift workers and homemakers.</span></div></div>
+  <div class="slot"><div class="slot__time">4:00 – 7:00 PM</div><div class="slot__what">Evening<span>Train after work or college.</span></div></div>
+  <div class="slot"><div class="slot__time">7:00 – 10:00 PM</div><div class="slot__what">Night<span>Finish the day with a late session.</span></div></div>
+  <div class="slot slot--closed"><div class="slot__time">Sunday</div><div class="slot__what">Closed<span>Rest and recover.</span></div></div>
+ </div>
+ <p class="fine">These are our open hours, not fixed class timings. Ask us about personal training slots.</p>
+</section>
+
+<!-- 7 OWNER + CONTACT -->
+<section id="contact" class="section section--alt">
+ <h2 class="section-title">Meet the founder &amp; get in touch</h2>
+ <div class="panel">
+  <!-- Replace the NK monogram div below with <img src="images/owner.jpg" alt="Nitin Kamble"> when ready -->
+  <div class="monogram" aria-label="Nitin Kamble">NK</div>
+  <h3 class="owner-name">Nitin Kamble</h3>
+  <p class="owner-title">Founder &amp; Head Trainer</p>
+  <p class="owner-bio">Nitin Kamble is a dedicated fitness professional and certified trainer who has spent years helping people get stronger and healthier. He founded Narayani Gym to bring disciplined strength training and proper workout guidance to the Nanded community. Whether you are walking into a gym for the first time or chasing a new personal best, Nitin and his team give you a welcoming, results-driven space and personal attention at every step.</p>
+  <div class="credentials"><strong>Experience &amp; credentials</strong><ul><li>✓ Certified Fitness &amp; Strength Trainer</li><li>✓ Body Transformation Specialist</li><li>✓ Personalized Workout &amp; Nutrition Guidance</li></ul></div>
+ </div>
+ <div class="panel">
+  <h3 class="form-title">Join Narayani Gym</h3>
+  <form id="form" class="form" novalidate>
+   <div><label for="n">Name</label><input id="n" class="field" required autocomplete="name"></div>
+   <div><label for="p">Phone / WhatsApp number</label><input id="p" type="tel" inputmode="tel" class="field" required autocomplete="tel"></div>
+   <div><label for="i">Interested in</label>
+    <select id="i" class="field"><option>General Gym Membership</option><option>Strength &amp; Hypertrophy Training</option><option>Fat Loss &amp; HIIT Conditioning</option><option>1-on-1 Personal Coaching &amp; Body Transformation</option><option>Beginner Foundation &amp; Mobility Program</option><option>Program Consultation</option></select></div>
+   <div><label for="m">Message</label><textarea id="m" rows="3" class="field"></textarea></div>
+   <p id="err" class="form-error" hidden>Enter your name and phone number so we can reach you.</p>
+   <button class="btn btn--gold btn--block" type="submit">Join Gym</button>
+   <div id="ok" class="form-success" role="status" hidden></div>
+  </form>
+  <div class="btn-row">
+   <a href="tel:+919921967570" class="btn btn--ghost">Call 9921967570</a>
+   <a href="https://wa.me/919921967570" target="_blank" rel="noopener" class="btn btn--whatsapp">WhatsApp 9921967570</a>
+  </div>
+  <div class="map-box">Google Map placeholder: paste your Google Maps embed &lt;iframe&gt; here</div>
+ </div>
+</section>
+
+<!-- 8 NUTRITION -->
+<section id="nutrition" class="section">
+ <h2 class="section-title">Simple nutrition rules for real progress</h2>
+ <div class="stack stack--lg">
+  <div class="card"><h3>Daily protein targets</h3><p>Aim for protein at every meal: dal, paneer, curd, eggs, chicken, fish, soy chunks and sprouts. A common target is about 1.2 to 1.6 g per kg of body weight a day if you train regularly. Spread it across 3 to 4 meals instead of one big serving.</p></div>
+  <div class="card"><h3>Pre- &amp; post-workout fueling</h3><p>Have a light meal 60 to 90 minutes before training, such as banana with peanut butter, poha, or oats. Within an hour after training, eat a meal with protein and carbohydrates, like rice with dal and curd, eggs with roti, or a chicken sandwich.</p></div>
+  <div class="card"><h3>Hydration &amp; recovery basics</h3><p>Drink water through the day, not just during your workout, and carry a bottle to the gym. Sleep 7 to 8 hours: muscles grow and recover while you rest. Keep at least one rest or light day each week.</p></div>
+  <div class="card"><h3>Sustainable fat loss vs. crash dieting</h3><p>Lose fat by eating slightly less than you burn and keeping protein high, not by skipping meals. Crash diets cost you muscle and energy and the weight returns. A steady loss of about 0.25 to 0.5 kg a week is realistic and lasts.</p></div>
+ </div>
+ <p class="note">These are general fitness guidelines, not medical advice. Personalized diet plans are available through a consultation with our team.</p>
+</section>
+
+<!-- 9 FAQ -->
+<section id="faq" class="section section--alt">
+ <h2 class="section-title">Frequently asked questions</h2>
+ <div class="faq">
+  <details name="faq"><summary>What are your opening hours?</summary><p>We are open Monday to Saturday, 5:00 AM to 10:00 PM. The gym is closed on Sundays.</p></details>
+  <details name="faq"><summary>Where is Narayani Gym?</summary><p>Chhatrapati Chowk to Kabra Nagar Road, Ambika Nagar, Tirumala Nagar, Nanded, Maharashtra 431605. Tap “View on Google Maps” in the Location card for directions.</p></details>
+  <details name="faq"><summary>I am a complete beginner. Can I join?</summary><p>Yes. Our Beginner Foundation &amp; Mobility Program starts with the basics, and a trainer will show you proper form before you move to heavier training.</p></details>
+  <details name="faq"><summary>How do I join the gym?</summary><p>Tap the Join Gym button, fill in the short form, and we will contact you. You can also call or WhatsApp us on 9921967570.</p></details>
+  <details name="faq"><summary>Do you offer personal training?</summary><p>Yes. Our 1-on-1 Personal Coaching &amp; Body Transformation program gives you a plan built around your goal and regular one-to-one attention.</p></details>
+  <details name="faq"><summary>Will I get diet and nutrition guidance?</summary><p>Yes. We offer personalized workout and nutrition guidance. Book a Program Consultation to talk through your goals with our team.</p></details>
+ </div>
+</section>
+
+<!-- 10 INSTAGRAM -->
+<section class="instagram">
+ <div class="instagram__box">
+  <div class="ig-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="#fff"/></svg></div>
+  <h2>@narayanigym</h2>
+  <p>Community highlights, member transformations and daily gym updates.</p>
+  <a href="https://www.instagram.com/narayanigym?avpt=MXZnbW44bnVpdm8xcg==" target="_blank" rel="noopener" class="btn btn--insta btn--block">Follow @narayanigym on Instagram</a>
+ </div>
+</section>
+</main>
+
+<footer class="site-footer">
+ <p class="footer-brand">Narayani Gym</p>
+ <p>Chhatrapati Chowk to Kabra Nagar Road, Ambika Nagar, Tirumala Nagar, Nanded, Maharashtra 431605</p>
+ <p>Mon–Sat: 5:00 AM – 10:00 PM</p>
+ <nav class="footer-links" aria-label="Footer"><a href="#home">Home</a><a href="#gallery">Gallery</a><a href="#programs">Programs</a><a href="#schedule">Schedule</a><a href="#contact">Contact</a><a href="#nutrition">Nutrition</a><a href="#faq">FAQ</a></nav>
+ <p>© <span id="yr">2026</span> Narayani Gym. All rights reserved.</p>
+</footer>
+
+<!-- STICKY BOTTOM QUICK-ACTION BAR -->
+<nav class="action-bar" aria-label="Quick actions">
+ <a class="ab-call" href="tel:+919921967570"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a>
+ <a class="ab-wa" href="https://wa.me/919921967570" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>WhatsApp</a>
+ <a class="ab-join" href="#contact"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M20 8v6M23 11h-6"/></svg>Join Gym</a>
+</nav>
+
+</div><!-- /.app -->
+
+<!-- Lightbox (full viewport) -->
+<div id="lb" class="lightbox" role="dialog" aria-modal="true" aria-label="Media viewer">
+ <button id="lbx" class="lightbox__close" type="button" aria-label="Close">×</button>
+ <figure class="lightbox__figure"><div id="lbimg" class="lightbox__media"></div><figcaption id="lbcap" class="lightbox__caption"></figcaption></figure>
+</div>
+
+<script>
+// =====================================================================
+// GALLERY MEDIA LIST: add as many photos and videos as you like.
+// Each item is one line. Copy a line, change the values, done.
+// Cards are shown in 4:5 portrait, so vertical phone photos and reels
+// fit naturally (images are cropped to fill with object-fit: cover).
+//
+//  PHOTO : {type:'image', cat:'Strength Zone', cap:'Caption', src:'images/squat-rack.jpg'}
+//  VIDEO (your own file) : {type:'video', cat:'Strength Zone', cap:'Caption', src:'videos/tour.mp4', thumb:'images/tour-cover.jpg'}
+//  VIDEO (YouTube)       : {type:'video', cat:'Group Studio', cap:'Caption', src:'https://www.youtube.com/watch?v=VIDEO_ID'}
+//
+//  cat   = 'Strength Zone' | 'Cardio & Turf' | 'Group Studio'  (videos also appear under the "Videos" tab automatically)
+//  cap   = short description (used for accessibility and the full-screen viewer)
+//  thumb = optional cover picture for a video card (leave out to use a plain play card)
+//  src   = leave '' to show a placeholder until your file is ready
+// =====================================================================
+const media=[
+ // ---- PHOTOS ----
+ {type:'image',cat:'Strength Zone',cap:'Heavy Free-Weight & Squat Rack Zone',src:'squat.JPG.jpeg'},   // e.g. 'images/squat-rack.jpg'
+ {type:'image',cat:'Strength Zone',cap:'Dumbbell Area & Benches',src:'dumb.JPG.jpeg'},
+ {type:'image',cat:'Cardio & Turf',cap:'Cardio Floor: Treadmills & Bikes',src:'cardio.JPG.jpeg'},
+ {type:'image',cat:'Cardio & Turf',cap:'Rooftop Functional Turf Zone',src:'gym28.JPG.jpeg'},
+ {type:'image',cat:'Group Studio',cap:'Group Class Studio',src:'gymchat.JPG.jpeg'},
+ {type:'image',cat:'Group Studio',cap:'Stretching & Mobility Corner',src:'gym33.JPG.jpeg'},
+ // ---- VIDEOS ----
+ {type:'video',cat:'Strength Zone',cap:'Gym Tour (local video file)',src:'2.mp4',thumb:''},           // e.g. src:'videos/gym-tour.mp4'
+ {type:'video',cat:'Group Studio',cap:'Class Highlights ',src:'1.mp4'}                        // e.g. src:'https://www.youtube.com/watch?v=VIDEO_ID'
+ // , add more items here, separated by commas
+];
+const cats=['All','Strength Zone','Cardio & Turf','Group Studio','Videos'];
+// =====================================================================
+
+const tabs=document.getElementById('tabs'),grid=document.getElementById('grid');
+const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbcap=document.getElementById('lbcap'),lbx=document.getElementById('lbx');
+const root=document.documentElement;
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function ytId(u){const m=u.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);return m?m[1]:null}
+const isYT=m=>m.type==='video'&&/youtu\.?be/.test(m.src||'');
+function thumb(m){
+ if(m.type==='image') return m.src?`<img src="${esc(m.src)}" alt="${esc(m.cap)}" loading="lazy" decoding="async">`:`<span>Photo</span>`;
+ const base=m.thumb?`<img src="${esc(m.thumb)}" alt="" loading="lazy" decoding="async">`:(m.src&&!isYT(m)?`<video src="${esc(m.src)}#t=0.5" preload="metadata" muted playsinline></video>`:`<span>Video</span>`);
+ return base+'<i class="play-badge" aria-hidden="true"></i>';
+}
+// Filter tabs are built once so the swipe position is not reset on tap
+tabs.innerHTML=cats.map(k=>`<button type="button" class="tab" data-c="${k}" aria-pressed="false">${k}</button>`).join('');
+function render(c){
+ tabs.querySelectorAll('.tab').forEach(b=>{const on=b.dataset.c===c;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))});
+ grid.innerHTML=media.map((m,i)=>({m,i})).filter(o=>c==='All'||(c==='Videos'?o.m.type==='video':o.m.cat===c)).map(({m,i})=>
+  `<div class="gallery-card" tabindex="0" role="button" data-i="${i}" aria-label="${m.type==='video'?'Play video':'Open photo'}: ${esc(m.cap)}"><div class="gallery-card__media">${thumb(m)}</div></div>`).join('');
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)render(b.dataset.c)});
+
+let opener=null;
+function stopMedia(){const v=lbimg.querySelector('video');if(v){v.pause();v.removeAttribute('src');v.load()}lbimg.innerHTML=''}
+function openMedia(i,from){
+ const m=media[i];let h;
+ if(m.type==='image') h=m.src?`<img src="${esc(m.src)}" alt="${esc(m.cap)}" decoding="async">`:`<span>Photo coming soon</span>`;
+ else if(!m.src) h=`<span>Video coming soon</span>`;
+ else if(isYT(m)){const id=ytId(m.src);h=id?`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" title="${esc(m.cap)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`:`<span>Invalid YouTube link</span>`}
+ else h=`<video src="${esc(m.src)}" controls autoplay playsinline preload="metadata"></video>`;
+ lbimg.innerHTML=h;lbcap.textContent=m.cap;opener=from||null;
+ lb.classList.add('open');root.classList.add('no-scroll');lbx.focus();
+}
+function closeMedia(){
+ stopMedia();lb.classList.remove('open');root.classList.remove('no-scroll');
+ if(opener){opener.focus({preventScroll:true});opener=null}
+}
+grid.addEventListener('click',e=>{const c=e.target.closest('.gallery-card');if(c)openMedia(c.dataset.i,c)});
+grid.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const c=e.target.closest('.gallery-card');if(c){e.preventDefault();openMedia(c.dataset.i,c)}}});
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.closest('#lbx'))closeMedia()});
+render('All');
+
+// Drawer menu
+const burger=document.getElementById('burger'),drawer=document.getElementById('drawer');
+function setDrawer(o){drawer.classList.toggle('open',o);burger.setAttribute('aria-expanded',String(o));burger.setAttribute('aria-label',o?'Close menu':'Open menu')}
+burger.onclick=()=>setDrawer(!drawer.classList.contains('open'));
+drawer.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setDrawer(false)));
+document.addEventListener('click',e=>{if(drawer.classList.contains('open')&&!e.target.closest('.site-header'))setDrawer(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMedia();setDrawer(false)}});
+
+// Pre-select form dropdown from buttons with data-plan
+document.querySelectorAll('.pick').forEach(a=>a.addEventListener('click',()=>{document.getElementById('i').value=a.dataset.plan}));
+
+// Form
+const f=document.getElementById('form'),ok=document.getElementById('ok'),err=document.getElementById('err');
+f.onsubmit=e=>{e.preventDefault();
+ const n=f.n.value.trim(),p=f.p.value.trim();
+ if(!n||!p){err.hidden=false;ok.hidden=true;return}
+ err.hidden=true;
+ ok.textContent=`Thanks, ${n}! We’ve received your request to join Narayani Gym (${f.i.value}) and will contact you on ${p} shortly.`;
+ ok.hidden=false;f.reset();
+};
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
